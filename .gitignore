@@ -34,3 +34,13 @@ build/
 
 ### Agents and IA
 .atl
+
+
+### Local secrets ###
+.env
+
+### Local profile secrets ###
+application-local.properties
+
+### help and tricks
+help.txt
